@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Your account, an order or a payment
+    url: https://t.me/FragifyApp
+    about: Please ask in Telegram. Everybody can read what you write here.
+  - name: Documentation of the API
+    url: https://fragify.dev/docs/en/
+    about: Every field, status and error.
+  - name: A weakness in security
+    url: https://github.com/Fragify/fragify-node/security/advisories/new
+    about: Please report it in private.

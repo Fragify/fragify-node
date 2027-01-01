@@ -1,0 +1,40 @@
+name: Something does not work
+description: A problem in the Node.js package
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everybody can read this. Please leave out API keys, signing secrets, wallet addresses, names of customers and references of real orders. A test key shows most problems just as well.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: The shortest code that shows it
+      render: ts
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: The error, with its code and requestId
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: fragify 1.0.0, Node.js 24.1, Ubuntu 24.04
+    validations:
+      required: true
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before you send it
+      options:
+        - label: There is no key, secret or data of a customer in this report.
+          required: true
