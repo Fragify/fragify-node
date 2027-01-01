@@ -1,0 +1,90 @@
+{
+  "name": "fragify",
+  "version": "1.0.0",
+  "description": "Official Node.js and TypeScript SDK for the Fragify API: buy Telegram Stars, Premium, NFT gifts, giveaways and Ads balance on Fragment, send Telegram gifts and transfer TON.",
+  "keywords": [
+    "fragify",
+    "fragment",
+    "fragment-api",
+    "telegram",
+    "telegram-stars",
+    "telegram-stars-api",
+    "telegram-premium",
+    "telegram-premium-api",
+    "telegram-gifts",
+    "nft-gifts",
+    "telegram-ads",
+    "telegram-giveaway",
+    "ton",
+    "ton-api",
+    "sdk"
+  ],
+  "homepage": "https://fragify.dev/docs/en/",
+  "bugs": {
+    "url": "https://github.com/Fragify/fragify-node/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fragify/fragify-node.git"
+  },
+  "license": "MIT",
+  "author": "Fragify (https://fragify.dev)",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md",
+    "README.fa.md"
+  ],
+  "engines": {
+    "node": ">=20.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "check:package": "publint --strict && attw --pack . && node scripts/check-install.mjs",
+    "check": "npm run build && npm run format:check && npm run lint && npm run typecheck && npm test && npm run check:package",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.6",
+    "@eslint/js": "^10.0.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.8",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.3.0",
+    "express": "^5.3.0",
+    "github-slugger": "^2.0.0",
+    "prettier": "^3.10.3",
+    "publint": "^0.3.25",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.79.0",
+    "vitest": "^5.1.2"
+  }
+}

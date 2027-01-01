@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+tests/readme-*/
+*.tgz
+*.log
+
+# Keys and secrets
+.env
+.env.*
+!.env.example
+
+.DS_Store
+.idea/
+.vscode/
