@@ -48,10 +48,10 @@
 - [شروع سریع](#شروع-سریع)
 - [کلید API](#کلید-api)
 - [امکانات](#امکانات)
-- [مبلغ‌ها](#مبلغها)
+- [مبلغ‌ها](#مبلغ‌ها)
 - [خطاها](#خطاها)
 - [جلوگیری از خرید تکراری](#جلوگیری-از-خرید-تکراری)
-- [وب‌هوک](#وبهوک)
+- [وب‌هوک](#وب‌هوک)
 - [حالت آزمایشی](#حالت-آزمایشی)
 - [تنظیمات](#تنظیمات)
 - [امنیت](#امنیت)
@@ -123,19 +123,19 @@ console.log(fragify.isTest); // true with a test key
 
 ## امکانات
 
-| بخش                                      | متدها                                                                                                                                                                    |
-| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [موجودی](#موجودی)                        | `balance.get`، `gifts.balance`                                                                                                                                           |
-| [محصول‌ها و قیمت](#محصولها-و-قیمت)       | `products.list` و `quote` برای هر چیزی که فرگمنت می‌فروشد                                                                                                                |
-| [استارز تلگرام](#استارز-تلگرام)          | `stars.check`، `stars.quote`، `stars.buy`                                                                                                                                |
-| [پریمیوم تلگرام](#پریمیوم-تلگرام)        | `premium.check`، `premium.quote`، `premium.buy`                                                                                                                          |
-| [گیفت تلگرام](#گیفت-تلگرام)              | `gifts.list`، `gifts.send`، <code dir="ltr">gifts.orders.&#42;</code>                                                                                                    |
-| [گیفت NFT](#گیفت-nft)                    | `nftGifts.check`، `nftGifts.quote`، `nftGifts.buy`                                                                                                                       |
-| [قرعه‌کشی](#قرعهکشی)                     | <code dir="ltr">giveaways.stars.&#42;</code>، <code dir="ltr">giveaways.premium.&#42;</code>                                                                             |
-| [تبلیغات تلگرام](#تبلیغات-تلگرام)        | `ads.check`، `ads.quote`، `ads.topUp`                                                                                                                                    |
-| [انتقال TON](#انتقال-ton)                | `transfers.send`، <code dir="ltr">.get</code>، <code dir="ltr">.find</code>، <code dir="ltr">.list</code>، <code dir="ltr">.iterate</code>، <code dir="ltr">.wait</code> |
-| [سفارش‌ها و تاریخچه](#سفارشها-و-تاریخچه) | `orders.get`، <code dir="ltr">.find</code>، <code dir="ltr">.list</code>، <code dir="ltr">.iterate</code>، <code dir="ltr">.wait</code>                                  |
-| [وب‌هوک](#وبهوک)                         | `verifyWebhook`                                                                                                                                                          |
+| بخش                                       | متدها                                                                                                                                                                    |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [موجودی](#موجودی)                         | `balance.get`، `gifts.balance`                                                                                                                                           |
+| [محصول‌ها و قیمت](#محصول‌ها-و-قیمت)       | `products.list` و `quote` برای هر چیزی که فرگمنت می‌فروشد                                                                                                                |
+| [استارز تلگرام](#استارز-تلگرام)           | `stars.check`، `stars.quote`، `stars.buy`                                                                                                                                |
+| [پریمیوم تلگرام](#پریمیوم-تلگرام)         | `premium.check`، `premium.quote`، `premium.buy`                                                                                                                          |
+| [گیفت تلگرام](#گیفت-تلگرام)               | `gifts.list`، `gifts.send`، <code dir="ltr">gifts.orders.&#42;</code>                                                                                                    |
+| [گیفت NFT](#گیفت-nft)                     | `nftGifts.check`، `nftGifts.quote`، `nftGifts.buy`                                                                                                                       |
+| [قرعه‌کشی](#قرعه‌کشی)                     | <code dir="ltr">giveaways.stars.&#42;</code>، <code dir="ltr">giveaways.premium.&#42;</code>                                                                             |
+| [تبلیغات تلگرام](#تبلیغات-تلگرام)         | `ads.check`، `ads.quote`، `ads.topUp`                                                                                                                                    |
+| [انتقال TON](#انتقال-ton)                 | `transfers.send`، <code dir="ltr">.get</code>، <code dir="ltr">.find</code>، <code dir="ltr">.list</code>، <code dir="ltr">.iterate</code>، <code dir="ltr">.wait</code> |
+| [سفارش‌ها و تاریخچه](#سفارش‌ها-و-تاریخچه) | `orders.get`، <code dir="ltr">.find</code>، <code dir="ltr">.list</code>، <code dir="ltr">.iterate</code>، <code dir="ltr">.wait</code>                                  |
+| [وب‌هوک](#وب‌هوک)                         | `verifyWebhook`                                                                                                                                                          |
 
 ### موجودی
 

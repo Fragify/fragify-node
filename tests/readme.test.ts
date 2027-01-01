@@ -66,8 +66,9 @@ describe('the READMEs', () => {
   it.each(['README.md', 'README.fa.md'])('%s has a heading for every link inside it', (file) => {
     const text = readFileSync(file, 'utf8').replace(/^```.*?^```$/gms, '');
     const slugger = new GithubSlugger();
-    const headings = [...text.matchAll(/^#+ (.+)$/gm)].map(([, title]) =>
-      slugger.slug(title ?? ''),
+    // GitHub keeps the zero-width non-joiner of Persian words, the slugger drops it.
+    const headings = [...text.matchAll(/^#+ (.+)$/gm)].map(([, title = '']) =>
+      slugger.slug(title.replaceAll('\u200c', 'zwnj')).replaceAll('zwnj', '\u200c'),
     );
     const links = [...text.matchAll(/(?:\]\(|\]: )#([^)\s]+)/g)].map(([, link]) => link);
     expect(links.length).toBeGreaterThan(20);
