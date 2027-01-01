@@ -2,7 +2,7 @@
 
 All changes that people who use the package notice. The form follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2027-01-01
 
 The first version, for version 1 of the [Fragify API](https://fragify.dev/docs/en/).
 
